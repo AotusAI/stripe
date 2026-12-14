@@ -1,6 +1,6 @@
 {
   "name": "stripe",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Review Stripe integrations for webhooks, idempotency and test-mode safety; Stripe MCP disabled until connected.",
   "author": {
     "name": "Aotus"
